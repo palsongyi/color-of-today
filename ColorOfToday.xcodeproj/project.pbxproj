@@ -6,8 +6,13 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		BEA4AF142F91C3AC00B3C18A /* gitignore in Resources */ = {isa = PBXBuildFile; fileRef = BEA4AF132F91C3A100B3C18A /* gitignore */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		BEA4AEDA2F91BDF800B3C18A /* ColorOfToday.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ColorOfToday.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		BEA4AF132F91C3A100B3C18A /* gitignore */ = {isa = PBXFileReference; lastKnownFileType = text; path = gitignore; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -32,6 +37,7 @@
 		BEA4AED12F91BDF800B3C18A = {
 			isa = PBXGroup;
 			children = (
+				BEA4AF132F91C3A100B3C18A /* gitignore */,
 				BEA4AEDC2F91BDF800B3C18A /* ColorOfToday */,
 				BEA4AEDB2F91BDF800B3C18A /* Products */,
 			);
@@ -109,6 +115,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				BEA4AF142F91C3AC00B3C18A /* gitignore in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
